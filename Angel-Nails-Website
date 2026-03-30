@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angel Nails & Spa</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #fff; color: #333; }
+    header { background: #f8c8dc; padding: 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5em; }
+    nav { display: flex; justify-content: center; gap: 20px; background: #333; padding: 10px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 40px; max-width: 900px; margin: auto; }
+    .services ul { list-style: none; padding: 0; }
+    .services li { margin-bottom: 10px; }
+    .pricing { background: #f4f4f4; padding: 20px; border-radius: 10px; }
+    footer { text-align: center; padding: 20px; background: #333; color: white; }
+    .btn { display: inline-block; padding: 10px 20px; background: #f8c8dc; color: #000; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Angel Nails & Spa</h1>
+  <p>Relax. Refresh. Beautiful Nails.</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Located in Superior, Wisconsin, Angel Nails & Spa offers high-quality nail care services in a cozy and relaxing environment. Our friendly staff is dedicated to making every customer feel welcome and pampered.</p>
+</section>
+
+<section id="services" class="services">
+  <h2>Services</h2>
+  <ul>
+    <li>Manicures</li>
+    <li>Pedicures</li>
+    <li>Acrylic Nails</li>
+    <li>Gel Polish</li>
+    <li>Nail Art</li>
+  </ul>
+</section>
+
+<section id="pricing" class="pricing">
+  <h2>Pricing</h2>
+  <p>Regular Manicure: $20</p>
+  <p>Gel Polish: $25</p>
+  <p>Gel Manicure: $35</p>
+  <p>Spa Pedicure: $50</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📍 3110 Tower Ave #2, Superior, WI</p>
+  <p>📞 (715) 392-1201</p>
+  <p>Walk-ins welcome, appointments recommended.</p>
+  <a class="btn" href="tel:17153921201">Call Now</a>
+</section>
+
+<footer>
+  <p>© 2026 Angel Nails & Spa</p>
+</footer>
+
+</body>
+</html>
